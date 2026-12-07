@@ -34,7 +34,7 @@ The dataset contains 12,330 observations and 17 predictor variables. It was divi
 The repository contains the datasets, descriptive analysis, individual modeling notebooks, final reporting-set evaluation, and final report.
 
 ```
-.
+Final_Project_DS4021/
 ├── README.md
 ├── Data/
 │   ├── reporting_set.csv
@@ -57,6 +57,7 @@ The repository contains the datasets, descriptive analysis, individual modeling 
 │   ├── eda_09_single_feature_auc.png
 │   ├── eda_table_numeric_summary.csv
 │   └── eda_table_purchase_rates.csv
+└── final_report.pdf
 ```
 
 ### Folder and File Descriptions
