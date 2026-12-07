@@ -35,6 +35,7 @@ The repository contains the datasets, descriptive analysis, individual modeling 
 
 ```
 Final_Project_DS4021/
+├── .gitignore
 ├── README.md
 ├── Data/
 │   ├── reporting_set.csv
