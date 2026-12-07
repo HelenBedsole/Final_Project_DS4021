@@ -46,8 +46,18 @@ The repository contains the datasets, descriptive analysis, individual modeling 
 │   ├── LogisticRegression_SVM.ipynb
 │   └── NeuralNetwork.ipynb
 ├── OUTPUT/
-│   └── .gitkeep
-└── final_report.pdf
+│   ├── .gitkeep
+│   ├── eda_01_class_balance.png
+│   ├── eda_02_numeric_distributions.png
+│   ├── eda_03_pagevalues.png
+│   ├── eda_04_rates_time_and_visitor.png
+│   ├── eda_05_rates_traffictype.png
+│   ├── eda_06_rates_browser_os_region.png
+│   ├── eda_07_spearman_correlations.png
+│   ├── eda_08_feature_pairs.png
+│   ├── eda_09_single_feature_auc.png
+│   ├── eda_table_numeric_summary.csv
+│   └── eda_table_purchase_rates.csv
 ```
 
 ### Folder and File Descriptions
@@ -59,7 +69,7 @@ The repository contains the datasets, descriptive analysis, individual modeling 
   - **Final_Reporting_Set_Evaluation.ipynb:** Comparison of optimized models, selection of the final model, and evaluation on the held-out reporting set.
   - **LogisticRegression_SVM.ipynb:** Development and optimization of L2-penalized Logistic Regression and Support Vector Machine models.
   - **NeuralNetwork.ipynb:** Development and optimization of a feed-forward neural network implemented in PyTorch.
-- **OUTPUT/**: Reserved for exported figures and tables. All project outputs are displayed inline within the notebooks, so no separate output files are included.
+- **OUTPUT/**: Figures (PNG) and summary tables (CSV) exported by EDA.ipynb. All other outputs are displayed inline within the notebooks.
 - **final_report.pdf**: Final report summarizing the research question, methodology, results, and discussion.
 
 ## 3. Group Member Responsibilities
