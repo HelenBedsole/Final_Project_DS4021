@@ -26,7 +26,7 @@ The dataset contains 12,330 observations and 17 predictor variables. It was divi
 | Group Member | Python Version | Operating System |
 |---|---|---|
 | Helen Bedsole | 3.13.5 | macOS 15.6.1 (ARM64) |
-| Matthew Benson | TBD | TBD |
+| Matthew Benson | 3.13.2 | Windows 11 (x64) |
 | Jason Chen | 3.12.2 | macOS Tahoe 26.6.2 |
 
 ## 2. Repository Structure
