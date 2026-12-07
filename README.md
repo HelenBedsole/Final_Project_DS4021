@@ -46,7 +46,6 @@ The repository contains the datasets, descriptive analysis, individual modeling 
 │   ├── LogisticRegression_SVM.ipynb
 │   └── NeuralNetwork.ipynb
 ├── OUTPUT/
-│   ├── .gitkeep
 │   ├── eda_01_class_balance.png
 │   ├── eda_02_numeric_distributions.png
 │   ├── eda_03_pagevalues.png
