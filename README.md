@@ -1,43 +1,75 @@
-# Predicting Online Shoppers' Purchasing Intentions
+# Predicting Online Shopper Purchases from Browsing Behavior
+
+DS 4021: Machine Learning | University of Virginia  
+Fall 2026
 
 ## Project Overview
 
-This project explores how machine learning can be used to predict whether an online shopping session will result in a purchase based on visitor behavior and session characteristics.
+This project investigates the extent to which browsing behavior can be used to predict purchasing decisions during online shopping sessions. Using the Online Shoppers Purchasing Intention Dataset, five classification models were developed, optimized, and compared to identify the model most effective at predicting purchasing behavior.
 
-Using the Online Shoppers Purchasing Intention Dataset, we train, optimize, and compare several classification models to identify which approach is most effective at predicting purchasing intentions.
+The dataset contains 12,330 observations and 17 predictor variables. It was divided into an 80% training set and a 20% reporting set, with the reporting set reserved exclusively for final model evaluation.
 
-**Course:** DS 4021 – Machine Learning  
-**Data Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)
+**Data Source:** [Online Shoppers Purchasing Intention Dataset – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)
 
-The dataset contains 12,330 observations and is divided into an 80% training set and a 20% reporting set. The reporting set is reserved exclusively for final model evaluation.
+## 1. Software and Platform
 
-## 1. Repository Structure
+- **Programming Language:** Python
+- **Development Environment:** Jupyter Notebook
+- **Python Packages:**
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - torch (PyTorch)
 
-The repository is organized as follows:
+| Group Member | Python Version | Operating System |
+|---|---|---|
+| Helen Bedsole | 3.13.5 | macOS 15.6.1 (ARM64) |
+| Matthew Benson | TBD | TBD |
+| Jason Chen | TBD | TBD |
+
+## 2. Repository Structure
+
+The repository contains the datasets, descriptive analysis, individual modeling notebooks, final reporting-set evaluation, and final report.
 
 ```
+.
 ├── README.md
 ├── Data/
 │   ├── reporting_set.csv
 │   └── training_set.csv
 ├── NOTEBOOKS/
+│   ├── EDA.ipynb
 │   ├── Ensemble_Methods.ipynb
+│   ├── Final_Reporting_Set_Evaluation.ipynb
 │   ├── LogisticRegression_SVM.ipynb
 │   └── NeuralNetwork.ipynb
-└── .gitignore
+├── OUTPUT/
+│   └── .gitkeep
+└── final_report.pdf
 ```
 
-- **Data:** Training and reporting datasets.
-- **NOTEBOOKS:** Individual notebooks containing data preprocessing, model training, hyperparameter optimization, performance evaluation, visualizations, and interpretation of results.
+### Folder and File Descriptions
 
-## 2. Group Member Responsibilities
+- **Data/**: Contains the training dataset used for model development and the held-out reporting dataset used for final model evaluation.
+- **NOTEBOOKS/**: Contains the descriptive analysis, individual modeling notebooks, and final reporting-set evaluation.
+  - **EDA.ipynb:** Exploratory visualizations and descriptive statistics.
+  - **Ensemble_Methods.ipynb:** Development and optimization of Random Forest and Gradient Boosting models.
+  - **Final_Reporting_Set_Evaluation.ipynb:** Comparison of optimized models, selection of the final model, and evaluation on the held-out reporting set.
+  - **LogisticRegression_SVM.ipynb:** Development and optimization of L2-penalized Logistic Regression and Support Vector Machine models.
+  - **NeuralNetwork.ipynb:** Development and optimization of a feed-forward neural network implemented in PyTorch.
+- **OUTPUT/**: Reserved for exported figures and tables. All project outputs are displayed inline within the notebooks, so no separate output files are included.
+- **final_report.pdf**: Final report summarizing the research question, methodology, results, and discussion.
 
-Each group member is responsible for independently training, optimizing, and evaluating their assigned models using the same training dataset and agreed-upon evaluation metrics.
+## 3. Group Member Responsibilities
+
+Each group member was responsible for independently developing and optimizing their assigned models using the same training dataset and common evaluation metrics.
 
 | Group Member | Assignment | Assigned Models |
-|---|---|---|
-| Helen Bedsole | Student 1 | L2-Penalized Logistic Regression and Support Vector Machine (SVM) |
-| Matt Benson | Student 2 | Two ensemble methods: one bagging-type model and one boosting-type model |
-| Jason Chen | Student 3 | Neural Network implemented and trained in PyTorch |
+|---|---|---|---|
+| Helen Bedsole | Student 1 | L2-penalized Logistic Regression and Support Vector Machine (SVM) | 
+| Matthew Benson | Student 2 | Random Forest and Gradient Boosting | 
+| Jason Chen | Student 3 | Feed-forward Neural Network (PyTorch) | 
 
-The individual results will inform our final model selection before evaluation on the untouched reporting set.
+The individual model results were compared using cross-validation performance to select the final model for evaluation on the held-out reporting set.
