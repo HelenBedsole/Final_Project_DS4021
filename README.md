@@ -27,7 +27,7 @@ The dataset contains 12,330 observations and 17 predictor variables. It was divi
 |---|---|---|
 | Helen Bedsole | 3.13.5 | macOS 15.6.1 (ARM64) |
 | Matthew Benson | TBD | TBD |
-| Jason Chen | TBD | TBD |
+| Jason Chen | 3.12.2 | macOS Tahoe 26.6.2 |
 
 ## 2. Repository Structure
 
@@ -67,7 +67,7 @@ The repository contains the datasets, descriptive analysis, individual modeling 
 Each group member was responsible for independently developing and optimizing their assigned models using the same training dataset and common evaluation metrics.
 
 | Group Member | Assignment | Assigned Models |
-|---|---|---|---|
+|---|---|---|
 | Helen Bedsole | Student 1 | L2-penalized Logistic Regression and Support Vector Machine (SVM) | 
 | Matthew Benson | Student 2 | Random Forest and Gradient Boosting | 
 | Jason Chen | Student 3 | Feed-forward Neural Network (PyTorch) | 
